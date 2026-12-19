@@ -1,0 +1,575 @@
+{
+  "exportedAt": "2026-12-12T14:55:08.361Z",
+  "sourceNote": "Sanitized public inventory snapshot exported from Smart Library SQLite database (no user or personal records).",
+  "editions": [
+    {
+      "id": 1,
+      "workId": 1,
+      "source": "open_library",
+      "sourceLabel": "Open Library",
+      "sourceId": "OL1222174M",
+      "title": "Kalki's Ponniyin Selvan",
+      "subtitle": null,
+      "authors": [],
+      "publisher": "I. Neelameggham]",
+      "publishedDate": "1993",
+      "publicationYear": 1993,
+      "firstPublishYear": null,
+      "isbn10": null,
+      "isbn13": null,
+      "language": "eng",
+      "edition": null,
+      "pageCount": null,
+      "description": null,
+      "categories": [],
+      "coverUrl": null,
+      "infoLink": "https://openlibrary.org/books/OL1222174M",
+      "olWorkKey": "OL23553598W",
+      "olEditionKey": "OL1222174M",
+      "googleVolumeId": null,
+      "importedAt": "2026-12-12T10:14:47.253Z",
+      "copies": {
+        "total": 17,
+        "available": 17,
+        "issued": 0,
+        "onHold": 0
+      },
+      "identifiers": [
+        {
+          "type": "ol_edition",
+          "value": "OL1222174M"
+        },
+        {
+          "type": "source:open_library",
+          "value": "OL1222174M"
+        }
+      ],
+      "otherIdentifiers": [
+        {
+          "type": "lccn",
+          "value": "94221585"
+        }
+      ],
+      "extra": {
+        "publishers": [
+          "I. Neelameggham]"
+        ],
+        "publishPlaces": [
+          "[Salt Lake City, Utah?"
+        ],
+        "physicalFormat": null,
+        "series": [],
+        "byStatement": " Ponni's beloved.",
+        "deweyDecimal": [],
+        "lcClassification": [
+          "MLCM 94/14275 (P)"
+        ],
+        "notes": null,
+        "apiRecord": "https://openlibrary.org/books/OL1222174M.json"
+      },
+      "languageName": "English",
+      "workLink": "https://openlibrary.org/works/OL23553598W",
+      "alsoFoundIn": [],
+      "otherEditions": [],
+      "normalizedTitle": "kalki s ponniyin selvan",
+      "copyList": [
+        {
+          "accession_number": "ACC-22",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-23",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-24",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-25",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-26",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-27",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-28",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-29",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-30",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-31",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-32",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-33",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-34",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-35",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-36",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-37",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACC-38",
+          "shelf_location": "GROUND",
+          "rack_number": "A-1",
+          "department": "History",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "workId": 2,
+      "source": "open_library",
+      "sourceLabel": "Open Library",
+      "sourceId": "OL61068190M",
+      "title": "Harry Potter and the Deathly Hallows",
+      "subtitle": null,
+      "authors": [
+        "J. K. Rowling"
+      ],
+      "publisher": "Arthur A. Levine Books",
+      "publishedDate": "2007",
+      "publicationYear": 2007,
+      "firstPublishYear": null,
+      "isbn10": "0545010225",
+      "isbn13": null,
+      "language": "eng",
+      "edition": null,
+      "pageCount": 759,
+      "description": "Burdened with the dark, dangerous, and seemingly impossible task of locating and destroying Voldermort's remaining Horcruxes, Harry, feeling alone and uncertain about his future, struggles to find the inner strength he needs to follow the path set out before him.",
+      "categories": [
+        "the Elder Wand",
+        "dementors",
+        "Juvenile literature",
+        "Juvenile works",
+        "Death",
+        "Fiction",
+        "Wizards",
+        "New York Times bestseller",
+        "nyt:series_books=2006-09-16",
+        "Schools",
+        "Magic",
+        "Magia"
+      ],
+      "coverUrl": "https://covers.openlibrary.org/b/id/15159977-L.jpg",
+      "infoLink": "https://openlibrary.org/books/OL61068190M",
+      "olWorkKey": "OL82586W",
+      "olEditionKey": "OL61068190M",
+      "googleVolumeId": null,
+      "importedAt": "2026-12-12T10:18:45.695Z",
+      "copies": {
+        "total": 10,
+        "available": 10,
+        "issued": 0,
+        "onHold": 0
+      },
+      "identifiers": [
+        {
+          "type": "isbn",
+          "value": "0545010225"
+        },
+        {
+          "type": "isbn",
+          "value": "9780545010221"
+        },
+        {
+          "type": "ol_edition",
+          "value": "OL61068190M"
+        },
+        {
+          "type": "source:open_library",
+          "value": "OL61068190M"
+        }
+      ],
+      "otherIdentifiers": [
+        {
+          "type": "lccn",
+          "value": "2007925449"
+        },
+        {
+          "type": "oclc",
+          "value": "155131850"
+        }
+      ],
+      "extra": {
+        "publishers": [
+          "Arthur A. Levine Books"
+        ],
+        "publishPlaces": [],
+        "physicalFormat": null,
+        "series": [],
+        "byStatement": null,
+        "deweyDecimal": [],
+        "lcClassification": [
+          "PZ7.R79835 Hak 2007"
+        ],
+        "notes": null,
+        "apiRecord": "https://openlibrary.org/books/OL61068190M.json"
+      },
+      "languageName": "English",
+      "workLink": "https://openlibrary.org/works/OL82586W",
+      "alsoFoundIn": [],
+      "otherEditions": [],
+      "normalizedTitle": "harry potter and the deathly hallows",
+      "copyList": [
+        {
+          "accession_number": "ACO-20",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACO-21",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACO-22",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACO-23",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACO-24",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACO-25",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACO-26",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACO-27",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACO-28",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACO-29",
+          "shelf_location": "first",
+          "rack_number": "A-1",
+          "department": "FICTION",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "workId": 3,
+      "source": "open_library",
+      "sourceLabel": "Open Library",
+      "sourceId": "OL32632932M",
+      "title": "Quantum physics for beginners",
+      "subtitle": "From Wave Theory to Quantum Computing. Understanding How Everything Works by a Simplified Explanation of Quantum Physics and Mechanics Principles",
+      "authors": [
+        "Carl J Pratt"
+      ],
+      "publisher": "Stefano Solimito",
+      "publishedDate": "Mar 21, 2021",
+      "publicationYear": 2021,
+      "firstPublishYear": null,
+      "isbn10": "1802356584",
+      "isbn13": "9781802356588",
+      "language": "eng",
+      "edition": null,
+      "pageCount": 84,
+      "description": null,
+      "categories": [
+        "Physics"
+      ],
+      "coverUrl": "https://covers.openlibrary.org/b/id/11266550-L.jpg",
+      "infoLink": "https://openlibrary.org/books/OL32632932M",
+      "olWorkKey": "OL24602178W",
+      "olEditionKey": "OL32632932M",
+      "googleVolumeId": null,
+      "importedAt": "2026-12-12T10:19:59.189Z",
+      "copies": {
+        "total": 5,
+        "available": 5,
+        "issued": 0,
+        "onHold": 0
+      },
+      "identifiers": [
+        {
+          "type": "isbn",
+          "value": "1802356584"
+        },
+        {
+          "type": "isbn",
+          "value": "9781802356588"
+        },
+        {
+          "type": "ol_edition",
+          "value": "OL32632932M"
+        },
+        {
+          "type": "source:open_library",
+          "value": "OL32632932M"
+        }
+      ],
+      "otherIdentifiers": [],
+      "extra": {
+        "publishers": [
+          "Stefano Solimito"
+        ],
+        "publishPlaces": [],
+        "physicalFormat": "hardcover",
+        "series": [],
+        "byStatement": null,
+        "deweyDecimal": [],
+        "lcClassification": [
+          "QC174.123.P7 2021"
+        ],
+        "notes": "Source title: Quantum physics for beginners: From Wave Theory to Quantum Computing. Understanding How Everything Works by a Simplified Explanation of Quantum Physics and Mechanics Principles",
+        "apiRecord": "https://openlibrary.org/books/OL32632932M.json"
+      },
+      "languageName": "English",
+      "workLink": "https://openlibrary.org/works/OL24602178W",
+      "alsoFoundIn": [],
+      "otherEditions": [],
+      "normalizedTitle": "quantum physics for beginners",
+      "copyList": [
+        {
+          "accession_number": "ACA-20",
+          "shelf_location": "THIRD",
+          "rack_number": "A-1",
+          "department": "Physics",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACA-21",
+          "shelf_location": "THIRD",
+          "rack_number": "A-1",
+          "department": "Physics",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACA-22",
+          "shelf_location": "THIRD",
+          "rack_number": "A-1",
+          "department": "Physics",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACA-23",
+          "shelf_location": "THIRD",
+          "rack_number": "A-1",
+          "department": "Physics",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        },
+        {
+          "accession_number": "ACA-24",
+          "shelf_location": "THIRD",
+          "rack_number": "A-1",
+          "department": "Physics",
+          "acquisition_date": "2026-12-12",
+          "status": "available",
+          "notes": null,
+          "due_at": null
+        }
+      ]
+    }
+  ]
+}

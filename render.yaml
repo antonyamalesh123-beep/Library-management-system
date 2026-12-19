@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: smart-library
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: LIBRARIAN_USERNAME
+        value: KAVIN M
+      - key: LIBRARIAN_PASSWORD
+        sync: false
+      - key: GOOGLE_BOOKS_API_KEY
+        sync: false
